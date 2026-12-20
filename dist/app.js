@@ -84,9 +84,10 @@
     imageDialogImage.src = work.dataset.image;
     imageDialogImage.alt = work.classList.contains("story-image-button")
       ? work.dataset.title
-      : `${work.dataset.title}研究结果图`;
+      : `${work.dataset.title} · 成果图`;
     imageDialogCaption.textContent = work.dataset.title;
     imageDialog.showModal();
+    imageDialogImage.parentElement.scrollTo(0, 0);
   });
 
   imageDialog.querySelector(".image-close").addEventListener("click", () => imageDialog.close());

@@ -8,7 +8,7 @@
       content="冉书寒的交互式个人作品与经历展示。"
     />
     <title>冉书寒</title>
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=projects-1220" />
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -113,7 +113,7 @@
 
     <dialog id="image-dialog" class="image-dialog">
       <button class="image-close" type="button" aria-label="关闭图片预览">×</button>
-      <img src="" alt="" />
+      <div class="figure-scroll"><img src="" alt="" /></div>
       <p></p>
     </dialog>
 
@@ -242,33 +242,46 @@
 
     <template id="template-projects">
       <div class="section-lead">
-        <p>从推荐系统、服务设计到预测建模，关注“分析结果如何真正进入决策”。</p>
-        <span>精选项目</span>
+        <p>两个产品设计项目与三项数据研究。点击研究成果图可放大查看。</p>
+        <span>5 个精选项目</span>
       </div>
       <div class="feature-grid">
         <article class="feature-card feature-lilac">
           <p class="item-meta">智能推荐 · Workflow · RAG</p>
           <h3>GiftRight 智能送礼推荐平台</h3>
-          <p>围绕关系、场合、预算与偏好建立知识结构，完成可演示的送礼推荐流程原型。</p>
+          <p>根据送礼对象、场合、预算和偏好生成礼物推荐卡片。用户可以反馈不满意的地方，调整需求后重新推荐。</p>
           <div class="tag-row"><span>Dify</span><span>RAG</span><span>知识库</span></div>
+          <a class="gift-demo" href="http://47.239.122.93:8080/?token=gift2026" target="_blank" rel="noopener noreferrer">体验 GiftRight <span aria-hidden="true">↗</span></a>
         </article>
         <article class="feature-card feature-sage">
-          <p class="item-meta">用户研究 · 服务设计</p>
-          <h3>顺丰国际“生日寄”服务创新</h3>
-          <p>分析跨境寄递场景，构建用户画像、需求分层和核心痛点优先级，输出服务蓝图与交互原型。</p>
-          <div class="tag-row"><span>用户旅程</span><span>服务蓝图</span><span>A/B 测试</span></div>
+          <p class="item-meta">官方合作项目 · 用户研究与服务设计</p>
+          <h3>顺丰国际“礼物寄”服务创新项目</h3>
+          <p>研究澳新、美加、英国等跨境送礼场景，构建用户画像，梳理需求层次与痛点优先级。针对送达时间不确定、寄递风险和惊喜体验难保障的问题，设计日期倒排、礼物风险预检、惊喜协同与异常恢复四项功能。</p>
+          <div class="tag-row"><span>用户路径</span><span>服务蓝图</span><span>交互原型</span></div>
         </article>
-        <article class="feature-card feature-blue">
-          <p class="item-meta">预测建模 · 营销优化</p>
-          <h3>电商复购预测与投放策略</h3>
-          <p>基于 10 万条用户行为数据完成清洗、分群、标签与特征分析，构建复购预测模型。</p>
-          <div class="metric-row"><span><strong>0.723</strong> ROC-AUC</span><span><strong>3.01×</strong> Top 10% Lift</span></div>
+        <article class="feature-card feature-blue research">
+          <div>
+            <p class="item-meta">IBA6102 · 预测建模与营销策略</p>
+            <h3>电商复购预测与投放策略</h3>
+            <p>基于 547,175 名客户的历史行为，预测未来 60 天内谁会复购。按梯度提升模型评分选取前 10% 的客户，可覆盖测试集中 30.1% 的复购者，优于传统 RFM 评分的 25.4%。建议在高分组随机发券，验证增量收益。</p>
+          </div>
+          <button class="work-card" type="button" data-image="./assets/projects/iba6102.svg" data-title="电商复购预测与投放策略"><img src="./assets/projects/iba6102.svg" alt="不同模型排名前 10% 的客户覆盖了多少复购者" loading="lazy"><span>放大查看研究成果图 ↗</span></button>
         </article>
-        <article class="feature-card feature-coral">
-          <p class="item-meta">模型评估 · 偏好分析</p>
-          <h3>大语言模型人类偏好分析</h3>
-          <p>分析多场景投票数据，以 Bradley–Terry 模型、逻辑回归与 Bootstrap 建立候选模型筛选框架。</p>
-          <div class="tag-row"><span>135,634 条投票</span><span>53 个模型</span><span>126 种场景</span></div>
+        <article class="feature-card feature-coral research">
+          <div>
+            <p class="item-meta">IBA6104 · 用户偏好与产品实验</p>
+            <h3>大语言模型回答偏好分析</h3>
+            <p>从 LMArena 的 135,634 条投票中筛出 35,765 对长度不同的英文回答。用户在 62.0% 的对比中选择了较长的回答。配对回归显示，长度与偏好的关联因任务而异，建议分别测试创意写作的详略和数学解答的关键步骤加粗。</p>
+          </div>
+          <button class="work-card" type="button" data-image="./assets/projects/iba6104.svg" data-title="大语言模型回答偏好分析"><img src="./assets/projects/iba6104.svg" alt="六类任务中回答长度翻倍与预测入选概率的关系" loading="lazy"><span>放大查看研究成果图 ↗</span></button>
+        </article>
+        <article class="feature-card feature-sage research">
+          <div>
+            <p class="item-meta">IBA6301 · 消费者行为与客户运营</p>
+            <h3>美妆电商首购与复购研究</h3>
+            <p>分析美妆店五个月的 1,949 万条行为记录，按购物车移除记录和历史购买天数分组。曾在多天购买的顾客中，40.76% 在随后两个月复购，约为仅在一天购买者的 4.1 倍。建议分别测试加购提醒和购后 15–30 天的补货提醒。</p>
+          </div>
+          <button class="work-card" type="button" data-image="./assets/projects/iba6301.svg" data-title="美妆电商首购与复购研究"><img src="./assets/projects/iba6301.svg" alt="加购未购者与老客各组随后两个月的购买率" loading="lazy"><span>放大查看研究成果图 ↗</span></button>
         </article>
       </div>
     </template>
@@ -326,6 +339,6 @@
       </div>
     </template>
 
-    <script src="./app.js"></script>
+    <script src="./app.js?v=projects-1220"></script>
   </body>
 </html>

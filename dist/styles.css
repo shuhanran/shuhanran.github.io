@@ -181,6 +181,28 @@ button:focus-visible, a:focus-visible { outline: 3px solid #776083; outline-offs
 .work-card > span { display: grid; gap: 0.3rem; padding: 0.9rem 1rem 1rem; }
 .work-card b { font-size: 0.88rem; line-height: 1.45; }
 .work-card small { color: var(--muted); font-size: 0.68rem; }
+.gift-demo {
+  display: inline-flex; align-items: center; gap: .75rem; margin-top: 1.2rem;
+  padding: .6rem 1rem; border-radius: 2rem; color: white; background: var(--lilac-dark);
+  font-size: .88rem; font-weight: 700; text-decoration: none;
+}
+.gift-demo:hover { background: #594666; }
+.research { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1.12fr; gap: 1.4rem; align-items: center; }
+.research p:not(.item-meta) { margin: 0; color: #514d55; font-size: .88rem; line-height: 1.8; }
+.research .work-card { grid-template-rows: auto auto; border-radius: 14px; }
+.research .work-card img { height: auto; aspect-ratio: 1200 / 740; object-fit: contain; }
+.research .work-card > span { padding: .5rem; font-size: .8rem; text-align: center; }
+@media (max-width: 840px) {
+  .research { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+}
+@media (max-width: 680px) {
+  .image-dialog:has(img[src*="/iba"]) { overflow: auto; }
+  .figure-scroll:has(img[src*="/iba"]) { overflow: auto; max-height: 70vh; }
+  .image-dialog img[src*="/iba"] { min-width: 750px; max-height: none; }
+  .image-dialog:has(img[src*="/iba"]) .image-close { top: auto; bottom: .6rem; }
+  .image-dialog:has(img[src*="/iba"]) p { padding-right: 4.2rem; font-size: .88rem; }
+  .image-dialog:has(img[src*="/iba"]) p::after { content: "左右滑动查看全图"; display: block; font-size: .75rem; color: var(--muted); }
+}
 
 .image-dialog { width: min(1050px, 92vw); max-height: 92vh; padding: 0; overflow: hidden; border: 0; border-radius: 28px; background: var(--paper-bright); box-shadow: var(--shadow); }
 .image-dialog::backdrop { background: rgba(35,32,39,0.72); backdrop-filter: blur(8px); }
