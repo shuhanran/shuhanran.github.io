@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>电商复购预测与投放策略</title>
+<rect x="0" y="0" width="1200" height="740" rx="0" fill="#edf4f7"/>
+<rect x="0" y="0" width="1200" height="142" rx="0" fill="#182d40"/>
+<rect x="42" y="24" width="6" height="95" rx="0" fill="#66dcca"/>
+<text x="66" y="40" font-size="21" fill="#87e3d5" font-weight="700" text-anchor="start">IBA6102   /   研究成果图</text>
+<text x="65" y="87" font-size="38" fill="#fff" font-weight="700" text-anchor="start">电商复购预测与投放策略</text>
+<text x="66" y="121" font-size="21" fill="#d6e6ee" font-weight="400" text-anchor="start">Synerise  ·  547,175 名客户  /  预测窗口 60 天</text>
+<rect x="36" y="164" width="706" height="510" rx="18" fill="white"/>
+<rect x="762" y="164" width="402" height="510" rx="18" fill="white"/>
+<text x="62" y="212" font-size="27" fill="#182d40" font-weight="700" text-anchor="start">只选前 10% 的客户，能覆盖多少复购者？</text>
+<text x="62" y="251" font-size="20" fill="#456077" font-weight="400" text-anchor="start">测试集复购者覆盖率  ·  随机选择一行显示理论期望</text>
+<text x="788" y="212" font-size="27" fill="#182d40" font-weight="700" text-anchor="start">主要发现</text>
+<rect x="788" y="234" width="348" height="2" rx="0" fill="#dce7ed"/>
+<text x="788" y="276" font-size="27" fill="#00766f" font-weight="700" text-anchor="start">30.1% 覆盖率</text>
+<text x="788" y="313" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">HGB 模型选出的客户涵盖了</text>
+<text x="788" y="345" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">约三成的实际复购者。</text>
+<rect x="788" y="377" width="348" height="2" rx="0" fill="#dce7ed"/>
+<text x="788" y="419" font-size="27" fill="#00766f" font-weight="700" text-anchor="start">3.01 倍</text>
+<text x="788" y="456" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">与随机选取同等人数相比，</text>
+<text x="788" y="488" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">HGB 找到的复购者约为其 3 倍。</text>
+<rect x="788" y="520" width="348" height="2" rx="0" fill="#dce7ed"/>
+<text x="788" y="562" font-size="27" fill="#00766f" font-weight="700" text-anchor="start">下一步 · 随机发券试验</text>
+<text x="788" y="599" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">在高分组内随机分配优惠券，</text>
+<text x="788" y="631" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">比较增量复购和净收益。</text>
+<text x="42" y="715" font-size="20" fill="#456077" font-weight="400" text-anchor="start">覆盖率衡量预测表现，发券效果仍待验证。</text>
+<text x="64" y="310" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">随机选择</text>
+<rect x="244" y="288" width="372" height="28" rx="5" fill="#eef3f6"/>
+<rect x="244" y="288" width="116.25" height="28" rx="5" fill="#97abb9"/>
+<text x="711" y="311" font-size="24" fill="#182d40" font-weight="700" text-anchor="end">10.0%</text>
+<text x="64" y="377" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">RFM 评分</text>
+<rect x="244" y="355" width="372" height="28" rx="5" fill="#eef3f6"/>
+<rect x="244" y="355" width="295.275" height="28" rx="5" fill="#557d99"/>
+<text x="711" y="378" font-size="24" fill="#182d40" font-weight="700" text-anchor="end">25.4%</text>
+<text x="64" y="444" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">全特征逻辑回归</text>
+<rect x="244" y="422" width="372" height="28" rx="5" fill="#eef3f6"/>
+<rect x="244" y="422" width="344.1" height="28" rx="5" fill="#557d99"/>
+<text x="711" y="445" font-size="24" fill="#182d40" font-weight="700" text-anchor="end">29.6%</text>
+<text x="64" y="511" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">随机森林</text>
+<rect x="244" y="489" width="372" height="28" rx="5" fill="#eef3f6"/>
+<rect x="244" y="489" width="347.5875" height="28" rx="5" fill="#557d99"/>
+<text x="711" y="512" font-size="24" fill="#182d40" font-weight="700" text-anchor="end">29.9%</text>
+<text x="64" y="578" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">梯度提升 HGB</text>
+<rect x="244" y="556" width="372" height="28" rx="5" fill="#eef3f6"/>
+<rect x="244" y="556" width="349.9125" height="28" rx="5" fill="#00766f"/>
+<text x="711" y="579" font-size="24" fill="#00766f" font-weight="700" text-anchor="end">30.1%</text>
+<text x="64" y="637" font-size="21" fill="#456077" font-weight="400" text-anchor="start">HGB 测试集 ROC-AUC 为 0.723，随机森林为 0.722。</text>
+</svg>

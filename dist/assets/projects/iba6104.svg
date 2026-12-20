@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>大语言模型回答偏好分析</title>
+<rect x="0" y="0" width="1200" height="740" rx="0" fill="#edf4f7"/>
+<rect x="0" y="0" width="1200" height="142" rx="0" fill="#182d40"/>
+<rect x="42" y="24" width="6" height="95" rx="0" fill="#66dcca"/>
+<text x="66" y="40" font-size="21" fill="#87e3d5" font-weight="700" text-anchor="start">IBA6104   /   研究成果图</text>
+<text x="65" y="87" font-size="38" fill="#fff" font-weight="700" text-anchor="start">大语言模型回答偏好分析</text>
+<text x="66" y="121" font-size="21" fill="#d6e6ee" font-weight="400" text-anchor="start">LMArena  ·  135,634 条原始投票  /  35,854 对符合条件的英文回答</text>
+<rect x="36" y="164" width="706" height="510" rx="18" fill="white"/>
+<rect x="762" y="164" width="402" height="510" rx="18" fill="white"/>
+<text x="62" y="212" font-size="27" fill="#182d40" font-weight="700" text-anchor="start">回答长度翻倍，用户选择它的概率如何变化？</text>
+<text x="62" y="251" font-size="20" fill="#456077" font-weight="400" text-anchor="start">配对回归预测差值（百分点）  ·  横线为 95% 置信区间</text>
+<text x="788" y="212" font-size="27" fill="#182d40" font-weight="700" text-anchor="start">主要发现</text>
+<rect x="788" y="234" width="348" height="2" rx="0" fill="#dce7ed"/>
+<text x="788" y="276" font-size="27" fill="#00766f" font-weight="700" text-anchor="start">62.0% 选择较长回答</text>
+<text x="788" y="313" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">在 35,765 对长度不同的回答中，</text>
+<text x="788" y="345" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">较长的一方更常被选中。</text>
+<rect x="788" y="377" width="348" height="2" rx="0" fill="#dce7ed"/>
+<text x="788" y="419" font-size="27" fill="#00766f" font-weight="700" text-anchor="start">创意写作与数学</text>
+<text x="788" y="456" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">长度翻倍时，预测概率分别增加</text>
+<text x="788" y="488" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">9.47 和 3.14 个百分点。</text>
+<rect x="788" y="520" width="348" height="2" rx="0" fill="#dce7ed"/>
+<text x="788" y="562" font-size="27" fill="#00766f" font-weight="700" text-anchor="start">下一步 · 分任务测试</text>
+<text x="788" y="599" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">写作任务对比不同详略程度，</text>
+<text x="788" y="631" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">数学题测试加粗关键步骤。</text>
+<text x="42" y="715" font-size="20" fill="#456077" font-weight="400" text-anchor="start">其他条件固定，任务可重叠，结果仅反映关联。</text>
+<rect x="207" y="277" width="2" height="315" rx="0" fill="#dbe7ed"/>
+<text x="207" y="622" font-size="19" fill="#456077" font-weight="400" text-anchor="middle">0</text>
+<rect x="300" y="277" width="2" height="315" rx="0" fill="#dbe7ed"/>
+<text x="300" y="622" font-size="19" fill="#456077" font-weight="400" text-anchor="middle">3</text>
+<rect x="393" y="277" width="2" height="315" rx="0" fill="#dbe7ed"/>
+<text x="393" y="622" font-size="19" fill="#456077" font-weight="400" text-anchor="middle">6</text>
+<rect x="486" y="277" width="2" height="315" rx="0" fill="#dbe7ed"/>
+<text x="486" y="622" font-size="19" fill="#456077" font-weight="400" text-anchor="middle">9</text>
+<rect x="579" y="277" width="2" height="315" rx="0" fill="#dbe7ed"/>
+<text x="579" y="622" font-size="19" fill="#456077" font-weight="400" text-anchor="middle">12</text>
+<text x="64" y="310" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">长提示词</text>
+<rect x="435.78" y="300" width="147.25" height="4" rx="0" fill="#557d99"/>
+<rect x="499.56" y="292" width="20" height="20" rx="10" fill="#557d99"/>
+<text x="708" y="310" font-size="23" fill="#557d99" font-weight="700" text-anchor="end">+9.76</text>
+<text x="64" y="363" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">创意写作</text>
+<rect x="456.86" y="353" width="87.41999999999996" height="4" rx="0" fill="#00766f"/>
+<rect x="490.57" y="345" width="20" height="20" rx="10" fill="#00766f"/>
+<text x="708" y="363" font-size="23" fill="#00766f" font-weight="700" text-anchor="end">+9.47</text>
+<text x="64" y="416" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">指令测试</text>
+<rect x="427.72" y="406" width="74.70999999999998" height="4" rx="0" fill="#557d99"/>
+<rect x="454.92" y="398" width="20" height="20" rx="10" fill="#557d99"/>
+<text x="708" y="416" font-size="23" fill="#557d99" font-weight="700" text-anchor="end">+8.32</text>
+<text x="64" y="469" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">复杂提示词</text>
+<rect x="410.67" y="459" width="42.78000000000003" height="4" rx="0" fill="#557d99"/>
+<rect x="422.06" y="451" width="20" height="20" rx="10" fill="#557d99"/>
+<text x="708" y="469" font-size="23" fill="#557d99" font-weight="700" text-anchor="end">+7.26</text>
+<text x="64" y="522" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">编程</text>
+<rect x="404.47" y="512" width="50.21999999999997" height="4" rx="0" fill="#557d99"/>
+<rect x="419.58" y="504" width="20" height="20" rx="10" fill="#557d99"/>
+<text x="708" y="522" font-size="23" fill="#557d99" font-weight="700" text-anchor="end">+7.18</text>
+<text x="64" y="575" font-size="22" fill="#182d40" font-weight="400" text-anchor="start">数学</text>
+<rect x="257.84" y="565" width="92.69" height="4" rx="0" fill="#00766f"/>
+<rect x="294.34000000000003" y="557" width="20" height="20" rx="10" fill="#00766f"/>
+<text x="708" y="575" font-size="23" fill="#00766f" font-weight="700" text-anchor="end">+3.14</text>
+</svg>
