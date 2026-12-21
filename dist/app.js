@@ -17,7 +17,7 @@
   let splashCursorAnimator = null;
 
   const panels = {
-    resume: { kicker: "PROFILE · EDUCATION", title: "简历与教育" },
+    resume: { kicker: "PROFILE · EDUCATION", title: "教育背景" },
     internships: { kicker: "01 · EXPERIENCE", title: "实习轨迹" },
     projects: { kicker: "02 · PROJECTS · PORTFOLIO", title: "项目与作品" },
     skills: { kicker: "03 · SKILL MAP", title: "技能坐标" },

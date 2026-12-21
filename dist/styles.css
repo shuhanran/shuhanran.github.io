@@ -543,63 +543,6 @@ body.motion-reduced *, body.motion-reduced *::before, body.motion-reduced *::aft
   100% { opacity: 1; transform: scale(1) rotate(0); }
 }
 
-.resume-original {
-  margin-top: 2.4rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--line);
-}
-
-.resume-original-heading {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.resume-original-heading h3 {
-  margin: 0.25rem 0 0;
-  font: 700 1.35rem Georgia, "Songti SC", serif;
-}
-
-.resume-original-heading a {
-  flex: none;
-  padding: 0.65rem 0.9rem;
-  border: 1px solid rgba(119, 96, 131, 0.28);
-  border-radius: 999px;
-  color: var(--lilac-dark);
-  background: rgba(255, 255, 255, 0.7);
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.resume-original-heading a:hover { background: white; }
-
-.resume-pdf {
-  display: block;
-  width: 100%;
-  height: min(920px, 72vh);
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: white;
-  box-shadow: 0 12px 30px rgba(55, 48, 61, 0.09);
-}
-
-.resume-pdf img { display: block; width: 100%; height: auto; }
-.resume-privacy-note { margin: 0.8rem 0 0; color: var(--muted); font-size: 0.76rem; line-height: 1.6; }
-
-.resume-preview {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: white;
-  box-shadow: 0 12px 30px rgba(55, 48, 61, 0.09);
-}
-
 @media (max-width: 680px) {
   .spring-garden {
     inset: 0;
@@ -611,8 +554,6 @@ body.motion-reduced *, body.motion-reduced *::before, body.motion-reduced *::aft
   .spring-garden::before,
   .spring-garden::after { display: none; }
   .portrait-art { inset: auto 0 92px; height: calc(100% - 92px); }
-  .resume-original-heading { align-items: flex-start; flex-direction: column; }
-  .resume-pdf { height: 62vh; min-height: 460px; }
 }
 
 /* Structured web layout and unified typography */
